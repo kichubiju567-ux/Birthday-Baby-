@@ -15,6 +15,69 @@ button{padding:12px 22px;border:none;border-radius:25px;background:#ff7fb0;color
 .hearts{position:fixed;inset:0;pointer-events:none;overflow:hidden}
 .heart{position:absolute;bottom:-20px;animation:float 8s linear infinite}
 @keyframes float{from{transform:translateY(0)}to{transform:translateY(-120vh)}}
+@keyframes float{
+  from{transform:translateY(0)}
+  to{transform:translateY(-100vh)}
+}
+
+.envelope-container{
+    width:320px;
+    height:220px;
+    margin:40px auto;
+    cursor:pointer;
+    position:relative;
+}
+
+.envelope{
+    position:relative;
+    width:100%;
+    height:100%;
+}
+
+.letter{
+    position:absolute;
+    left:10%;
+    bottom:10px;
+    width:80%;
+    height:170px;
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 5px 20px rgba(0,0,0,.15);
+    transition:1s;
+    z-index:1;
+    overflow:auto;
+}
+
+.flap{
+    position:absolute;
+    top:0;
+    width:100%;
+    height:120px;
+    background:#ffb6c1;
+    clip-path:polygon(0 0,100% 0,50% 100%);
+    transform-origin:top;
+    transition:1s;
+    z-index:3;
+}
+
+.front{
+    position:absolute;
+    bottom:0;
+    width:100%;
+    height:150px;
+    background:#ffc0cb;
+    clip-path:polygon(0 0,50% 50%,100% 0,100% 100%,0 100%);
+    z-index:2;
+}
+
+.open .flap{
+    transform:rotateX(180deg);
+}
+
+.open .letter{
+    transform:translateY(-130px);
+}
 </style>
 </head>
 <body>
@@ -47,7 +110,7 @@ button{padding:12px 22px;border:none;border-radius:25px;background:#ff7fb0;color
 </div>
 
 <div class="card">
-<h2>📸 Our Memories</h2>
+<h2>📸 Mine🥹💋</h2>
 <div class="gallery">
 <img src="pic01.jpg"><img src="pic02.jpg">
 <img src="pic03.jpg"><img src="pic04.jpg">
@@ -61,25 +124,46 @@ button{padding:12px 22px;border:none;border-radius:25px;background:#ff7fb0;color
 </div>
 
 <div class="card">
-<h2>❤️ Reasons I Love You</h2>
+<h2> Reasons I Love You🫣💋</h2>
 <p>Your smile</p>
 <p>Your care</p>
 <p>Your voice</p>
 <p>The way you understand me</p>
-<p>The happiness you bring into my life</p>
+<p>The happiness you bring into my life...thalavedhana aahnelum 😝😹💋💋 </p>
 </div>
 
-<div class="card">
-<h2>💌 Love Letter</h2>
-<p>Happy Birthday Baby. Thank you for being part of my life, for the smiles, memories and love. Every moment with you is special. I hope your day is filled with happiness and everything you wish for.</p>
-<p>I love you endlessly. ❤️</p>
-<p><b>— Ninte Kettyon ❤️</b></p>
+<div class="envelope-container" onclick="this.classList.toggle('open')">
+
+  <div class="envelope">
+    <div class="letter">
+      <h2>💌 Love Letter</h2>
+
+      <p>
+        Happy Birthday chundharii💋.
+        Thank you for being part of my life.
+      </p>
+
+      <p>
+        I love you endlessly. ❤️
+      </p>
+
+      <p>
+        <b>— Ninte Kettyon ❤️</b>
+      </p>
+    </div>
+
+    <div class="flap"></div>
+    <div class="front"></div>
+  </div>
+
 </div>
 
 <div class="card">
 <h2>🎁 Final Surprise</h2>
 <button onclick="document.getElementById('surprise').classList.remove('hidden')">Open Your Final Surprise</button>
-<p id="surprise" class="hidden">No matter what happens, I will always cherish you. Happy Birthday Baby ❤️</p>
+<p id="surprise" class="hidden">No matter what happens, I will always cherish you. Happy Birthday Baby ❤️..
+Mmmmuuuuuuuuaaaahhh 😘😘😘😘😘😘💋💋💋💋💋💋💋💋💋❤️❤️❤️
+loveee yooooouuuuhh more and more and moreee kunjii🥹💋💋💋😚😚</p>
 </div>
 </div>
 
